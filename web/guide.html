@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide d’utilisation · SOLIDOR</title>
+<style>
+  :root { --vert: #1F6B4F; --encre: #1E2622; --doux: #5F6B64; --fond: #F7F8F6; --ligne: #E3E8E4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--encre); background: #fff; }
+  .page { display: grid; grid-template-columns: 230px minmax(0, 1fr); max-width: 1100px; margin: 0 auto; }
+  nav { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 20px 14px; border-right: 1px solid var(--ligne); background: var(--fond); }
+  nav b { display: block; font-size: 17px; color: var(--vert); margin-bottom: 12px; }
+  nav a { display: block; padding: 5px 8px; border-radius: 8px; color: var(--encre); text-decoration: none; font-size: 14px; }
+  nav a:hover { background: #EAF0EC; }
+  nav .g { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #8A958E; margin: 12px 8px 4px; }
+  main { padding: 24px 32px 80px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  h2 { font-size: 21px; margin: 40px 0 8px; padding-top: 10px; border-top: 1px solid var(--ligne); color: var(--vert); }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  p, li { color: #2C3530; }
+  .intro { color: var(--doux); }
+  .ex { background: var(--fond); border-left: 3px solid var(--vert); padding: 10px 14px; border-radius: 0 10px 10px 0; margin: 10px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+  td, th { border: 1px solid var(--ligne); padding: 6px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--fond); }
+  kbd { background: var(--fond); border: 1px solid var(--ligne); border-radius: 6px; padding: 0 6px; font: inherit; font-size: 13px; }
+  @media (max-width: 760px) { .page { grid-template-columns: 1fr; } nav { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--ligne); } main { padding: 18px; } }
+  @media print { nav { display: none; } .page { display: block; } }
+</style>
+</head>
+<body>
+<div class="page">
+<nav>
+  <b>SOLIDOR · Guide</b>
+  <a href="#demarrer">Bien démarrer</a>
+  <div class="g">Clients</div>
+  <a href="#adherents">Clients et fiches</a>
+  <a href="#cartes">Le carnet et les comptes</a>
+  <a href="#types">Autres tontines (alimentaire…)</a>
+  <a href="#collecte">Collecte terrain</a>
+  <a href="#cotisations">Encaisser, corriger, retirer</a>
+  <a href="#tontines">Tontines tournantes</a>
+  <a href="#import">Importer des fichiers</a>
+  <div class="g">Argent</div>
+  <a href="#prets">Prêts et pénalités</a>
+  <a href="#tresorerie">Caisses</a>
+  <a href="#rapports">Exports et dossier banque</a>
+  <a href="#tableau">Tableau de bord</a>
+  <div class="g">Équipe et réglages</div>
+  <a href="#personnel">Personnel et accès</a>
+  <a href="#paie">Paie du personnel</a>
+  <a href="#parametres">Paramètres</a>
+  <a href="#journal">Journal d’audit</a>
+  <a href="#assistant">Assistant de démarrage</a>
+</nav>
+<main>
+<h1>Guide d’utilisation</h1>
+<p class="intro">SOLIDOR gère l’épargne, les tontines, la collecte sur le terrain, les prêts et les caisses d’une structure de microfinance ou de tontine. Chaque page de l’application a un bouton <kbd>?</kbd> qui ouvre ce guide à la bonne section.</p>
+
+<h2 id="demarrer">Bien démarrer</h2>
+<ol>
+  <li><b>Paramètres › Structure</b> : nom, contacts, logo, couleur, puis vos caisses et banques.</li>
+  <li><b>Paramètres › Tontines et comptes</b> : part de la structure sur chaque page du carnet, frais d’ouverture du compte épargne, prêt sur tontine, et vos autres tontines.</li>
+  <li><b>Personnel</b> : créez l’équipe (caissiers, collecteurs…). Chacun reçoit son identifiant et choisit son mot de passe à la première connexion.</li>
+  <li><b>Clients › Importer</b> : reprenez vos clients et vos soldes depuis vos fichiers Excel ou votre ancien logiciel.</li>
+  <li><b>Caisses</b> : si vous n’importez pas la trésorerie, saisissez les soldes de départ (Clients › Importer › Soldes de départ des caisses).</li>
+</ol>
+
+<h2 id="adherents">Clients et fiches</h2>
+<p>La liste montre, pour chaque client, son collecteur, son compte tontine, son compte épargne, ses autres tontines et ce qu’il doit encore sur son prêt. <b>Cliquez sur une ligne</b> pour ouvrir la fiche.</p>
+<p>En haut de la fiche : <b>ce qu’il a chez nous</b> (tous ses comptes), puis une tuile par compte : compte tontine, compte épargne, chaque autre tontine, son prêt.</p>
+<h3>Adhésion</h3>
+<p>À l’adhésion, cochez ce que le client ouvre : le <b>compte tontine</b> (carnet) est toujours ouvert ; cochez <b>compte épargne</b> s’il le veut (frais d’ouverture), et les autres tontines créées par la structure. Un client « tontine seule » peut ouvrir son compte épargne plus tard : fiche › <kbd>⋯</kbd> › Ouvrir un compte épargne (frais payés en espèces ou pris sur son compte tontine).</p>
+
+<h2 id="cartes">Le carnet : tontine journalière</h2>
+<p>Le carnet a <b>une page par mois, toujours 31 cases</b>, quel que soit le mois (février compris). Chaque case garde la <b>date du versement</b>.</p>
+<ul>
+  <li>La structure garde <b>une mise par page</b> (réglable dans Paramètres › Tontines et comptes) ; le client garde les 30 autres.</li>
+  <li>À la fin du mois, les cases non remplies restent vides et une nouvelle page commence.</li>
+  <li>Une ancienne page peut être <b>complétée plus tard</b> : choisissez la page avec ◀ ▶, puis « Compléter cette page ». Le versement est daté du jour où il est payé.</li>
+  <li>Un montant plus grand que ce qui reste sur la page continue sur la page suivante.</li>
+  <li>La part de la structure n’apparaît <b>jamais</b> sur les reçus, relevés et messages du client.</li>
+</ul>
+<div class="ex">Mise de 500 F. Page pleine : 31 × 500 = 15 500 F. La structure garde 500 F, le client a 15 000 F sur son compte tontine.</div>
+<h3>Compte tontine et compte épargne</h3>
+<p>L’argent du carnet est sur le <b>compte tontine</b>. Il est disponible dès qu’il est encaissé (au bureau : tout de suite ; sur le terrain : quand le collecteur l’a versé au bureau). Le client présente son carnet pour <b>retirer</b>, ou peut <b>virer</b> l’argent sur son compte épargne pour le garder chez nous.</p>
+<p>Sur le <b>compte épargne</b>, il dépose et retire quand il veut. S’il n’a pas d’argent sur lui, il peut <b>payer ses cotisations avec son épargne</b> (Encaisser › « Avec son épargne ») : les cases du carnet se remplissent normalement.</p>
+<h3>Plusieurs cartes, arrêter une carte</h3>
+<p>Le client peut avoir plusieurs cartes (Carnet › <kbd>⋯</kbd> › Nouvelle carte) : la mise du jour devient la somme de ses cartes. <b>Arrêter</b> une carte (Carnet › <kbd>⋯</kbd>) prend effet tout de suite : l’argent reste sur son compte tontine, il peut le retirer ou le virer immédiatement.</p>
+
+<h2 id="types">Autres tontines (alimentaire, fin d’année…)</h2>
+<p>En plus de la tontine journalière, chaque structure crée ses propres tontines à montant libre dans <b>Paramètres › Tontines et comptes › Créer une tontine</b>.</p>
+<table>
+  <tr><th>Réglage</th><th>Exemple</th></tr>
+  <tr><td>Nom</td><td>Tontine alimentaire</td></tr>
+  <tr><td>Fin d’exercice</td><td>31/12</td></tr>
+  <tr><td>Part gardée par la structure</td><td>1 semaine sur 52, 1 mois sur 12, un pourcentage, un montant fixe par an, ou rien</td></tr>
+  <tr><td>Quand la part est prise</td><td>Au premier retrait, au fil des cotisations, ou à la fin de l’exercice</td></tr>
+  <tr><td>Part de l’agent sur cette part</td><td>40 % (le reste pour la structure)</td></tr>
+</table>
+<p>Le client cotise ce qu’il veut, quand il veut. La part de la structure est prise selon le réglage choisi et n’apparaît pas sur ses reçus.</p>
+<div class="ex">104 000 F cotisés dans l’année, règle « 1 semaine sur 52 » : la structure garde 2 000 F, dont 800 F pour l’agent (40 %).</div>
+<p>L’argent saisi par un collecteur est disponible quand le collecteur l’a remis au caissier.</p>
+
+<h2 id="collecte">Collecte terrain</h2>
+<p>Le collecteur ouvre <b>Ma tournée</b> sur son téléphone. Pour chaque client, une case verte pour la tontine journalière (avec la mise) et une case orange pour chaque autre tontine cochée dans sa fiche. Si le client a un prêt, une case pour le remboursement et, si une pénalité est due, une case pour la pénalité.</p>
+<p>Au bureau, le caissier enregistre le <b>versement</b> du collecteur (Collecte terrain › Aujourd’hui). L’argent des clients devient disponible au fur et à mesure des versements, dans l’ordre des cotisations.</p>
+
+<h2 id="cotisations">Encaisser, corriger, retirer</h2>
+<p>Tout se fait depuis la <b>fiche du client</b> : onglet Carnet pour encaisser, liste « Versements de cette page » pour imprimer un reçu, corriger une erreur (montant, date ou client) ou l’annuler, onglet Retraits et virements pour sortir de l’argent. Il n’y a pas de clôture du jour : quand le collecteur verse l’argent au bureau, c’est terminé.</p>
+
+<h2 id="tontines">Tontines tournantes</h2>
+<p>Module désactivé au départ (Paramètres › Structure › Modules). Groupes où chaque membre reçoit la cagnotte à son tour. SOLIDOR suit les tours, les cotisations de chaque membre, les retards et les cagnottes à verser.</p>
+
+<h2 id="import">Importer des fichiers</h2>
+<p>Clients › Importer. L’assistant se fait en trois étapes.</p>
+<ol>
+  <li><b>Déposer</b> : glissez tous vos fichiers en même temps (Excel ou CSV).</li>
+  <li><b>Vérifier</b> : SOLIDOR montre ce qu’il a reconnu dans chaque fichier, les totaux qui seront créés, et seulement les points à régler.</li>
+  <li><b>Importer</b> : date de reprise, mise et collecteur par défaut, puis Importer.</li>
+</ol>
+<h3>Fichiers reconnus</h3>
+<table>
+  <tr><th>Fichier</th><th>Ce qu’il devient</th></tr>
+  <tr><td>Fiche client (une par fichier)</td><td>Identité, téléphone, photo, solde de la tontine journalière (« épargne à la carte »), cotisations directes, prêt</td></tr>
+  <tr><td>Liste de clients</td><td>Une ligne par client : nom, téléphone, catégorie, collecteur, solde…</td></tr>
+  <tr><td>Liste des cartes</td><td>Cartes avec numéro, mise, cotisé et solde. La numérotation continue après le plus grand numéro.</td></tr>
+  <tr><td>Liste des cotisations et des remboursements de cotisations</td><td>Chaque versement et chaque retrait, avec sa date, dans la tontine à montant libre choisie (ex. tontine alimentaire)</td></tr>
+  <tr><td>Liste des prêts</td><td>Prêts avec leur numéro, leur date, le reste à payer. SOLIDOR refait l’échéancier.</td></tr>
+  <tr><td>Liste des comptes</td><td>Solde de chaque compte dans une tontine du même nom, sans part prélevée. La ligne de la structure elle-même est écartée.</td></tr>
+  <tr><td>Mouvements de trésorerie</td><td>Chaque mouvement dans la caisse du même nom, avec une catégorie devinée que vous pouvez changer</td></tr>
+</table>
+<h3>Bon à savoir</h3>
+<ul>
+  <li>Une liste partielle ne change que ce qu’elle contient : une liste des prêts ne touche ni l’épargne ni les téléphones.</li>
+  <li>Le même client présent dans plusieurs fichiers est regroupé (par code, sinon par nom).</li>
+  <li>Réimporter les mêmes fichiers ne crée pas de doublon : les soldes sont corrigés par une écriture de reprise.</li>
+  <li>Quand la fiche et les listes ne donnent pas le même solde, l’assistant vous demande lequel garder.</li>
+  <li>Les soldes repris ne créent aucun mouvement de caisse.</li>
+  <li>Dates au format JJ/MM/AAAA. Civilité : M., Mme ou Mlle (ou H / F).</li>
+</ul>
+
+<h2 id="prets">Prêts</h2>
+<p>Deux sortes de prêts (Prêts › Nouveau prêt) :</p>
+<ul>
+  <li><b>Prêt sur tontine</b>, pour un client sans compte épargne. Calculé sur sa mise : une page pour le client (31 cases moins la part de la structure). <b>×2</b> : il reçoit 2 fois ce montant (sa page cotisée + 1 prêtée) et rembourse avec la page du mois suivant. <b>×3</b> : 3 fois, remboursé avec les 2 pages suivantes. Il continue de cotiser chaque jour ; ces pages remboursent le prêt toutes seules et ne peuvent pas être retirées avant la fin.</li>
+  <li><b>Prêt sur compte</b> : le client doit avoir un compte épargne. Le remboursement suit le produit choisi.</li>
+</ul>
+<div class="ex">Mise de 1 000 F : une page = 30 000 F. Prêt ×3 : le client reçoit 90 000 F (30 000 F de sa page + 60 000 F prêtés), remboursés par ses 2 pages suivantes.</div>
+<p>Le <b>produit</b> (Paramètres › Prêts) ne donne que la façon de rembourser : fixe ou dégressif, barème par tranches, rythme, retards, remboursement anticipé. Les <b>frais de dossier</b> (aucun, % ou montant fixe) et la <b>garantie</b> se choisissent pour chaque client, au moment du prêt. Une garantie « épargne bloquée » bloque l’argent de son compte épargne.</p>
+<ul>
+  <li>Pas de pénalité si le retard est rattrapé dans le même mois. Après, la pénalité du produit s’applique.</li>
+  <li>Seule la direction peut réduire ou annuler une pénalité.</li>
+</ul>
+
+<h2 id="tresorerie">Caisses</h2>
+<p>En haut, le solde de chaque caisse ; cliquez sur une caisse pour ne voir que ses opérations.</p>
+<ul>
+  <li>L’argent des clients entre et sort par la <b>caisse principale</b> (ou une autre caisse du bureau).</li>
+  <li><b>Chez les collecteurs</b> : l’argent reçu sur le terrain, en attendant que le collecteur le verse au bureau.</li>
+  <li><b>Banque</b> : seulement pour la structure. Dépôts et retraits entre la caisse principale et la banque : Nouvelle opération › Transfert.</li>
+  <li><b>Journal</b> : les opérations rangées par jour, avec le choix du mois. Le crayon ✎ change la caisse d’une opération.</li>
+  <li><b>Bilans</b> : gains et dépenses, et bilan du mois.</li>
+</ul>
+<p>Créer une caisse ou une banque : Paramètres › Structure › Caisses et banques.</p>
+
+<h2 id="rapports">Exports et dossier pour une banque</h2>
+<p>Chaque liste a son bouton Excel / PDF (clients, journal des caisses, collecte). Le dossier demandé par une banque ou un bailleur (activité, épargne, prêts, PAR 30, résultats) est dans <b>Caisses › Bilans › Pour une banque ou un bailleur</b>.</p>
+
+<h2 id="tableau">Tableau de bord</h2>
+<p>En premier, <b>À faire aujourd’hui</b> : prêts en retard, versements attendus, accès à envoyer… Puis quatre chiffres clés. Le bouton <b>Statistiques</b> ouvre les graphiques ; <b>Rapport PDF avec graphiques</b> les imprime.</p>
+
+<h2 id="personnel">Personnel et accès</h2>
+<p>Chaque personne appartient à une catégorie (direction, caissiers, collecteurs…) qui donne ses droits. Les droits peuvent être ajustés personne par personne. À la première connexion, chacun choisit son mot de passe et peut changer son identifiant.</p>
+
+<h2 id="paie">Paie du personnel</h2>
+<p>Parts des collecteurs (sur les mises des cartes et sur la part des autres tontines), salaires fixes, avances. On valide puis on paie depuis une caisse.</p>
+
+<h2 id="parametres">Paramètres</h2>
+<table>
+  <tr><th>Rubrique</th><th>Contenu</th></tr>
+  <tr><td>Structure</td><td>Identité, logo et couleurs, caisses et banques, modules</td></tr>
+  <tr><td>Tontines et comptes</td><td>Tontine journalière (part par page), compte épargne (frais d’ouverture), prêt sur tontine (multiples), carnets papier, autres tontines</td></tr>
+  <tr><td>Prêts</td><td>Produits de prêt : remboursement, barème, retards</td></tr>
+  <tr><td>Équipe et paie</td><td>Règles de rémunération</td></tr>
+  <tr><td>Messages</td><td>WhatsApp et e-mails envoyés aux clients</td></tr>
+  <tr><td>Données</td><td>Importer, sauvegarde, serveur</td></tr>
+</table>
+<p>Pour changer de code de licence : sur l’écran de connexion, cliquez sur le logo.</p>
+
+<h2 id="corrections">Corrections : annuler, rétablir, doublons, imports</h2>
+<p><b>Annuler</b> : à côté de chaque versement, retrait, mouvement d’épargne, cotisation d’une autre tontine ou opération de caisse, le bouton « Annuler » demande un motif. L’opération n’est pas effacée : elle reste visible, barrée, sous le tableau (« opérations annulées »), et les soldes se recalculent. <b>Rétablir</b> la remet exactement comme avant.</p>
+<p><b>Corriger</b> : « Corriger » change le montant, la date ou le <b>client</b> d’un versement saisi sur la mauvaise personne.</p>
+<p><b>Page Corrections</b> (menu Administration) : toutes les annulations, l’<b>historique des imports</b> avec « Annuler cet import » (retire tout ce que le fichier a ajouté, et peut se rétablir), et les <b>doublons</b> (même nom ou même téléphone) avec « Fusionner en une fiche » ou « Ce sont des personnes différentes ». Une fusion se défait depuis l’onglet Annulations.</p>
+<p><b>Plusieurs carnets pour un client</b> : un client peut tenir plusieurs carnets sur la même fiche (« ➕ Nouveau carnet »). Les mises s’additionnent. À l’import, une personne déjà présente avec un autre numéro de carnet est reconnue : le carnet est ajouté à sa fiche, sans doublon, et l’ancien numéro est noté.</p>
+<p>Ces actions dépendent du droit « Corrections », que le directeur donne dans Personnel › Accès.</p>
+
+<p><b>Collecteur</b> : il peut annuler lui-même ses propres saisies <b>du jour</b>, tant que l’argent n’est pas remis au bureau (droit « Corrections » sur « Voir », donné d’office aux collecteurs ; mettez « Aucun » pour le retirer). Ensuite, seul le bureau corrige.</p>
+<p><b>Historique des saisies</b> (Collecte › « Mon historique ») : toutes les saisies du collecteur, avec filtres par période (aujourd’hui, hier, 7 jours, ce mois, dates au choix), par client (liste déroulante), par type et par état (chez le collecteur, remis au bureau, annulé). Une ligne par jour, à ouvrir ; 10 saisies au plus, puis « Voir les autres ». Le directeur choisit le collecteur.</p>
+
+<h2 id="maj">Mises à jour</h2>
+<p>Quand une nouvelle version est prête, SOLIDOR affiche « Nouvelle version de SOLIDOR » en haut de l’écran. Cliquez sur « Installer maintenant » : elle se télécharge, SOLIDOR se ferme puis se rouvre tout seul avec la nouvelle version. Vos données restent sur le PC et sur le serveur. La version téléphone se met à jour toute seule.</p>
+
+<h2 id="journal">Journal d’audit</h2>
+<p>Qui a fait quoi et quand : chaque création, correction, suppression et connexion.</p>
+
+<h2 id="assistant">Assistant de démarrage</h2>
+<p>Les étapes pour régler une nouvelle structure, dans l’ordre. Elles sont aussi rappelées en haut du tableau de bord tant qu’elles ne sont pas faites.</p>
+</main>
+</div>
+</body>
+</html>
